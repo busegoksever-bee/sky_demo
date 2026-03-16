@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# temporary files
+tmp/
+cache/
+
+# uploaded files
+uploads/
+results/
+overlays/
+frames/
+
+# python
+__pycache__/
+*.pyc
+
+# environment
+.env
+venv/
